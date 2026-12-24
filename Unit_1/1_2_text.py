@@ -1,4 +1,4 @@
-# Name: Anmol Kumar Sinha Sharma
+# Name: Anmol Kumar Sinha 
 # Roll Number: RU-25-10222
 # Unit: 1
 # Question: 1.2
